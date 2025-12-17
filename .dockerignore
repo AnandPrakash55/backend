@@ -1,0 +1,10 @@
+.git
+.gitignore
+*.md
+.env
+.env.local
+*.log
+db/sqlc/
+vendor/
+.DS_Store
+
